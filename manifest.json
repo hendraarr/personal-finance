@@ -1,8 +1,0 @@
-{
-  "name": "Maxim Tracker",
-  "short_name": "Maxim Tracker",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#101827"
-}
